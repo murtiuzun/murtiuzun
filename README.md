@@ -20,6 +20,7 @@
 
 | Proje | Açıklama | Bağlantılar |
 |---|---|---|
+| **[Desen AI Studio](https://github.com/murtiuzun/desen-ai-studio)** | Tekstil desinatörleri için kayıpsız metraj, 300 DPI dokuma ekose/pötikare, bordür &amp; tişört/şort placement, RTX GPU Real-ESRGAN 4x netleştirme ve 100–600 DPI katmanlı .PSD masaüstü stüdyosu | [Kod](https://github.com/murtiuzun/desen-ai-studio) |
 | **[Logo Studio](https://github.com/murtiuzun/logo-studio)** | Vektörel .SVG, 4K şeffaf .PNG ve 300 DPI katmanlı .PSD logo bulucu, görselden tanıma (WinRT OCR / Gemini Vision) & dahili Raster-to-SVG Auto-Tracer | [Kod](https://github.com/murtiuzun/logo-studio) |
 | **[Shutterstock Otomasyon](https://github.com/murtiuzun/shutterstock-otomasyon)** | Yapay zekâ destekli (Ollama / Gemini / OpenAI) Shutterstock SEO etiketleme, kayıpsız JPEG XMP gömme, CSV &amp; FTPS masaüstü uygulaması | [Kod](https://github.com/murtiuzun/shutterstock-otomasyon) · [Windows Setup v0.01](https://github.com/murtiuzun/shutterstock-otomasyon/releases/tag/v0.01) |
 | **[Toment](https://github.com/murtiuzun/toment)** | Modern, hafif ve stabil Türkçe BitTorrent masaüstü istemcisi (`libtorrent` + Edge WebView2) | [Kod](https://github.com/murtiuzun/toment) · [Windows Setup v1.0.0](https://github.com/murtiuzun/toment/releases/tag/v1.0.0) |
